@@ -27,7 +27,7 @@ A modern, responsive, and interactive developer portfolio showcasing the skills,
 ├── style.css                            # Modern stylesheet with CSS custom properties
 ├── script.js                            # Interactive features, terminal & simulator
 ├── assets/
-│   ├── profile.png                      # Profile photograph
+│   ├── picture.jpeg                     # Profile photograph
 │   └── Swasthik_Nayak_Resume.pdf        # Downloadable resume document
 ├── Blue White Gray Minimalist CV Resume.pdf # Original resume PDF
 └── README.md                            # Documentation
